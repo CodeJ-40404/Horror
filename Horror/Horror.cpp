@@ -1799,6 +1799,8 @@ int main() {
     createGameFiles();
 
     // 游戏流程
+
+
     questionnaireScene();    // 问卷崩坏
     wechatScene();          // 微信交互
     cityMapScene();             // 地图探索
